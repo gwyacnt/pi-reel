@@ -1,0 +1,14 @@
+[Unit]
+Description=Pi Reel backend
+After=network.target
+RequiresMountsFor=/opt/pi-reel/backend
+
+[Service]
+User=pi
+WorkingDirectory=/opt/pi-reel/backend
+ExecStart=/usr/bin/python3 server.py --config config.json
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,8 @@
+{
+  "profiles": [
+    {"id": "personal", "name": "Personal", "path": "/mnt/videos/personal"},
+    {"id": "favorites", "name": "Favorites", "path": "/mnt/videos/favorites"}
+  ],
+  "host": "0.0.0.0",
+  "port": 8787
+}

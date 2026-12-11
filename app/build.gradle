@@ -1,0 +1,14 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+android {
+    namespace 'io.pireel.player'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'io.pireel.player'
+        minSdk 23
+        targetSdk 34
+        versionCode 3
+        versionName '1.2'
+    }
+}
